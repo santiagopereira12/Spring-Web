@@ -9,12 +9,11 @@ import java.util.Map;
 
 @RestController
 public class RestUserController {
+    User user = new User("Santiago", "Pereira");
+    Map<String, Object> body = new HashMap<>();
 
     @GetMapping("/detailsRest")
     public Map<String, Object> details(){
-        User user = new User("Santiago", "Pereira");
-        Map<String, Object> body = new HashMap<>();
-
         body.put("title", "Hola Mundo with Spring Boot");
         body.put("User",user);
         return body;
